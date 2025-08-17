@@ -1,0 +1,25 @@
+# Core
+streamlit
+pandas
+numpy
+
+# NLP & Sentiment
+transformers
+torch
+scikit-learn
+
+# Speech Recognition & Text-to-Speech
+speechrecognition
+pyaudio
+gTTS
+
+# Database (SQLite / SQLAlchemy)
+sqlalchemy
+
+# Email
+smtplib  # (built-in, no need to install)
+email-validator
+
+# Utilities
+python-dotenv
+loguru
